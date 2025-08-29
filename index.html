@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Image Gallery</h1>
+        <p>A curated collection of nature, urban, and portrait photography</p>
+    </header>
+
+    <main class="gallery-container">
+        <div class="gallery-grid">
+            <!-- Nature Landscapes -->
+            <div class="gallery-item" data-category="nature">
+                <img src="img/1.jpg" alt="Mountain landscape with lake reflection" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">KFC</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="nature">
+                <img src="img/2.jpg" alt="Coastal landscape with dramatic clouds" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">KFC</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="nature">
+                <img src="img/3.jpg" alt="Forest pathway in autumn" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">KFC</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="nature">
+                <img src="img/4.jpg" alt="Mountain peak with snow" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">KFC</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="nature">
+                <img src="img/5.jpg" alt="Serene lake with mountain backdrop" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">KFC</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="nature">
+                <img src="img/6.jpg" alt="Desert landscape with cacti" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Muthurasu</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="nature">
+                <img src="img/7.jpg" alt="Rolling hills landscape" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Muthurasu</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="nature">
+                <img src="img/8.jpg" alt="Tropical beach with palm trees" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Rich</span>
+                </div>
+            </div>
+
+            <!-- Urban Photography -->
+            <div class="gallery-item" data-category="urban">
+                <img src="img/9.jpg" alt="City skyline at sunset" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Muthurasu</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="urban">
+                <img src="img/10.jpg" alt="Modern architecture with glass facades" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Muthurasu</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="urban">
+                <img src="img/11.jpg" alt="Street photography with urban life" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Muthurasu</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="urban">
+                <img src="img/12.jpg" alt="Urban bridge architecture" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Muthurasu</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="urban">
+                <img src="img/13.jpg" alt="City street with traffic lights" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Muthurasu</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="urban">
+                <img src="img/14.jpg" alt="Metropolitan cityscape at night" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Muthurasu</span>
+                </div>
+            </div>
+
+            <!-- Portrait Photography -->
+            <div class="gallery-item" data-category="portrait">
+                <img src="img/15.jpg" alt="Professional portrait with soft lighting" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Muthurasu</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="portrait">
+                <img src="img/16.jpg" alt="Natural portrait with outdoor setting" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Manapad</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="portrait">
+                <img src="img/17.jpg" alt="Artistic portrait with creative composition" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">Manapad</span>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-category="portrait">
+                <img src="img/18.jpg" alt="Studio portrait with dramatic lighting" loading="lazy">
+                <div class="image-overlay">
+                    <span class="category-tag">KLU</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="closeLightbox" aria-label="Close lightbox">&times;</button>
+            <button class="lightbox-nav lightbox-prev" id="prevImage" aria-label="Previous image">&#8249;</button>
+            <img id="lightboxImage" src="" alt="" class="lightbox-image">
+            <button class="lightbox-nav lightbox-next" id="nextImage" aria-label="Next image">&#8250;</button>
+            <div class="lightbox-info">
+                <span id="imageCounter" class="image-counter"></span>
+                <span id="imageCategory" class="image-category"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
